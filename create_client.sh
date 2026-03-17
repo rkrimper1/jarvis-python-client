@@ -30,17 +30,9 @@ cp requirements.txt $ZIP_DIR/requirements.txt
 cp jarvis_client.py $ZIP_DIR/jarvis_client.py
 
 
-cp -R agents $ZIP_DIR/agents
-cp -R business $ZIP_DIR/business
-cp -R common $ZIP_DIR/common
-cp -R facility $ZIP_DIR/facility
+cp -R pb $ZIP_DIR/pb
 cp -R google $ZIP_DIR/google
-cp -R hardware $ZIP_DIR/hardware
-cp -R intelligence $ZIP_DIR/intelligence
-cp -R learning $ZIP_DIR/learning
-cp -R nlp $ZIP_DIR/nlp
-cp -R security $ZIP_DIR/security
-cp -R voice $ZIP_DIR/voice
+
 
 # zip the client up
 zip -r jarvis-client-version_number-python.zip jarvis-python-client
