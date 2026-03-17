@@ -35,5 +35,4 @@ generate:
 	./generate.sh
 
 clean:
-	rm -rf agent business common facility google hardware intelligence learning nlp security voice
-	rm -rf proto buf.lock jarvis-python-client jarvis-client-version_number-python.zip
+	rm -rf google pb proto buf.lock jarvis-python-client jarvis-client-version_number-python.zip

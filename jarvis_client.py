@@ -28,11 +28,11 @@ import requests
 
 import grpc
 
-import common.common_pb2 as common_dot_common__pb2
-import security.security_pb2 as security_dot_security__pb2
-import security.security_pb2_grpc as security_dot_security__pb2_grpc
-import business.business_pb2 as business_dot_business__pb2
-import business.business_pb2_grpc as business_dot_business__pb2_grpc
+import pb.common.common_pb2 as common_dot_common__pb2
+import pb.security.security_pb2 as security_dot_security__pb2
+import pb.security.security_pb2_grpc as security_dot_security__pb2_grpc
+import pb.business.business_pb2 as business_dot_business__pb2
+import pb.business.business_pb2_grpc as business_dot_business__pb2_grpc
 
 
 

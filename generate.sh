@@ -22,11 +22,10 @@
 PROTO_DIR=proto
 PROTO_REF_DIR=proto-ref
 GOOGLE_PROTO_DIR=proto-ref/google
+API_DIR=pb
 
+mkdir $API_DIR
 
 #create the Python proto references for the jarvis api
-python3 -m grpc_tools.protoc -I $PROTO_DIR -I $GOOGLE_PROTO_DIR --python_out=. --pyi_out=. --grpc_python_out=. $PROTO_DIR/**/*.proto
+python3 -m grpc_tools.protoc -I $PROTO_DIR -I $GOOGLE_PROTO_DIR --python_out=. --pyi_out=. --grpc_python_out=. $PROTO_DIR/*/**/*.proto
 
-
-# create the Python references for the google reference protos
-python3 -m grpc_tools.protoc -I $PROTO_REF_DIR --python_out=.  --pyi_out=.  --grpc_python_out=.  $GOOGLE_PROTO_DIR/*/*.proto
