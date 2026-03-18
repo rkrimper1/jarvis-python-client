@@ -16,7 +16,7 @@
 #    Author:         Robert Krimper, https://www.linkedin.com/in/robert-krimper
 #    Modified by:    
 #    Module:         generate.sh
-#    Description:    Generates the Python API files from the proto files, these are needed for the go gRPC client
+#    Description:    Generates the Python API files from the proto files, these are needed for the Python gRPC client
 #
 
 PROTO_DIR=proto

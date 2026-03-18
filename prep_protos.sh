@@ -16,7 +16,7 @@
 #    Author:         Robert Krimper, https://www.linkedin.com/in/robert-krimper
 #    Modified by:    
 #    Module:         prep_protos.sh
-#    Description:    Strips out features of the Jarvis protos that do not work in GO
+#    Description:    Strips out features of the Jarvis protos that do not work in Python
 #    Assumptions:    The script assumes tagger and validator are on 
 #                    a line by themselves.  
 #                    The script assumes you've cloned the jarvis repo alongside
@@ -28,14 +28,14 @@ SOURCE_DIR=../jarvis/proto/
 PROTO_DIR=proto
 PROTO_REF_DIR=proto-ref/google
 
-# Copy Javis proto files to the proto directory. This will be the basis for the Go client.
+# Copy Javis proto files to the proto directory. This will be the basis for the Python client.
 cp -a $SOURCE_DIR. $PROTO_DIR
 
 cp -a $PROTO_REF_DIR $PROTO_DIR/google
 # Move into the proto directory and use the stripper to remove the 
-# excess proto file features that do not work in GO.
+# excess proto file features that do not work in Python.
 cd proto && protoc --stripper_out=. --stripper_opt=paths=source_relative */**/*.proto
 
-# The proto files are now ready to be used in the go client. 
-# They have been stripped of features that do not work in GO, 
+# The proto files are now ready to be used in the Python client. 
+# They have been stripped of features that do not work in Python, 
 # and the google proto references have been refreshed.
