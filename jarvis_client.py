@@ -23,7 +23,7 @@ from __future__ import print_function
 
 import logging
 import os
-import json 
+import json
 import requests
 
 import grpc
@@ -38,12 +38,13 @@ import pb.business.business_pb2_grpc as business_dot_business__pb2_grpc
 
 def auth(stub):
     metadata = common_dot_common__pb2.RequestMeta(
-        request_id="auth-001"
+        request_id="sec-auth-001"
     )
     req = security_dot_security__pb2.AuthenticateRequest(
         meta=metadata,
         subject_id="tony-stark",
-        method=  security_dot_security__pb2.AUTH_METHOD_TOKEN  
+        method=  security_dot_security__pb2.AUTH_METHOD_PASSCODE,
+        credential_payload=b"tony-stark"
     )
     respToken=""
     try:
